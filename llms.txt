@@ -8,6 +8,8 @@
 - [Dashboard](https://platform.numberchecker.ai)
 - [Pricing](https://numberchecker.ai/pricing)
 
+The minimum upload is one number. A billable task with 100 numbers is charged for **1,100 numbers** under the current billing minimum.
+
 ## Product facts
 - Brand: NumberChecker.
 - Product code: `us_carrier_premium` only.
@@ -30,13 +32,17 @@
 - Never expose an API key in production browser code.
 - Process only identifiers you are authorized to verify.
 
-Last reviewed: 2026-10-30.
+Documentation updated: 2026-12-14.
 
 
-## Upload and billing limits verified 2026-10-30
+## Result retention
+
+Download results within 60 days of task creation. After expiry the status query returns HTTP 410 (`task_expired`) without a download link.
+
+## Upload and billing limits
 
 | Task type | Minimum upload | Maximum upload | Minimum billable quantity |
 | --- | ---: | ---: | ---: |
-| `us_carrier_premium` | 1 | 10,000,000 | 100 |
+| `us_carrier_premium` | 1 | 10,000,000 | 1,100 |
 
 Upload minimum and minimum billable quantity are different. A smaller accepted upload can still be billed at the stated minimum. Zero means no billing floor. A wholly failed/unprocessed task is not charged a fabricated minimum. Check current account pricing before submitting.

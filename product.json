@@ -45,12 +45,12 @@
       ],
       "fields_note": "Live sample currently contains Number, number_type, carrier, and city only.",
       "product_id": 73,
-      "min_billable_numbers": 100,
+      "min_billable_numbers": 1100,
       "available": true
     }
   ],
   "pricing_url": "https://numberchecker.ai/pricing",
   "maintainer": "NumberChecker",
   "license": "MIT",
-  "last_reviewed": "2026-10-30"
+  "last_reviewed": "2026-12-14"
 }

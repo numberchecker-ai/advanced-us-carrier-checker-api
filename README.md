@@ -11,6 +11,8 @@ The **Advanced US Carrier Checker API** accepts a text file of phone numbers, cr
 > [!NOTE]
 > This repository covers the standalone product code `us_carrier_premium` only. Other product codes are outside its scope.
 
+> The minimum upload is one number. A billable task with 100 numbers is charged for **1,100 numbers** under the current billing minimum.
+
 ## Product facts
 
 | API fact | Value |
@@ -18,7 +20,7 @@ The **Advanced US Carrier Checker API** accepts a text file of phone numbers, cr
 | Product code | `us_carrier_premium` |
 | Input | Text file, one phone per line |
 | Processing mode | Asynchronous bulk task |
-| Minimum upload | 1 identifiers |
+| Minimum upload | 1 identifier |
 | Maximum upload | 10,000,000 identifiers |
 | Export fields | `Number`, `number_type`, `carrier`, `city` |
 
@@ -87,13 +89,17 @@ See the [NumberChecker pricing page](https://numberchecker.ai/pricing). This rep
 
 NumberChecker is not affiliated with the third-party service named by this product family. Use this API only for authorized processing and comply with applicable privacy laws and platform terms.
 
-*Last reviewed: 2026-10-30 · Maintained by NumberChecker.*
+*Documentation updated: 2026-12-14 · Maintained by NumberChecker.*
 
 
-## Upload and billing limits verified 2026-10-30
+## Result retention
+
+Download results within 60 days of task creation. After expiry the status query returns HTTP 410 (`task_expired`) without a download link.
+
+## Upload and billing limits
 
 | Task type | Minimum upload | Maximum upload | Minimum billable quantity |
 | --- | ---: | ---: | ---: |
-| `us_carrier_premium` | 1 | 10,000,000 | 100 |
+| `us_carrier_premium` | 1 | 10,000,000 | 1,100 |
 
 Upload minimum and minimum billable quantity are different. A smaller accepted upload can still be billed at the stated minimum. Zero means no billing floor. A wholly failed/unprocessed task is not charged a fabricated minimum. Check current account pricing before submitting.
